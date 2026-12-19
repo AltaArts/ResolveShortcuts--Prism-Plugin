@@ -143,7 +143,7 @@ class Prism_ResolveShortcuts_Functions(object):
     def setIcon(self, extension):
         if self.shortcutsEnabled and self.useIcon:
             try:
-                if extension == EXTENSION:
+                if extension == EXTENSION.lower():
                     icon = os.path.join(self.pluginLocation, "UserInterfaces", "ResolveShortcuts.ico")
                     logger.debug("Loaded ResolveShortcut Icon")
                     return icon
