@@ -437,7 +437,7 @@ class Prism_ResolveShortcuts_Functions(object):
         lo_pluginLoc.addWidget(but_browsePluginLoc)
         lo_resolveConfig.addLayout(lo_pluginLoc)
 
-        l_pluginLocExample = QLabel("             (example:  C:/ProgramData/Prism2/plugins/CustomPlugins/ResolveShortcuts)")
+        l_pluginLocExample = QLabel("             (example:  C:/ProgramData/Prism Pipeline/plugins/CustomPlugins/ResolveShortcuts)")
         l_pluginLocExample.setStyleSheet("font-size: 8pt;")
         lo_resolveConfig.addWidget(l_pluginLocExample)
 
@@ -511,7 +511,7 @@ class Prism_ResolveShortcuts_Functions(object):
         self.but_removeEnviroVar.setToolTip(tip)
 
         tip = ("Location of Davinci Resolve's main executable.\n\n"
-               "Should be automantically set during plugin load.")
+               "Should be automatically set during plugin load.")
         l_resolveExecutable.setToolTip(tip)
         self.e_resolveEXE.setToolTip(tip)
         but_browseResolveEXE.setToolTip(tip)
@@ -519,20 +519,20 @@ class Prism_ResolveShortcuts_Functions(object):
         tip = ("Location of the Resolve API script that is included\n"
                "with Davinci Resolve.\n"
                "(DaVinciResolveScript.py)\n\n"
-               "Should be automantically set during plugin load.")
+               "Should be automatically set during plugin load.")
         l_dvrScriptPath.setToolTip(tip)
         self.e_resolveApiScript.setToolTip(tip)
         but_browseResolveApiScript.setToolTip(tip)
 
         tip = ("Location of Prism's Python executable (python.exe)\n"
                "Note:  Other python3 exe's might work.\n\n"
-               "Should be automantically set during plugin load.")
+               "Should be automatically set during plugin load.")
         l_prismPython.setToolTip(tip)
         self.e_prismPython.setToolTip(tip)
         but_browsePrismPython.setToolTip(tip)
 
         tip = ("Location of Resolve Shortcuts plugin directory.\n\n"
-               "Should be automantically set during plugin load.")
+               "Should be automatically set during plugin load.")
         l_pluginLoc.setToolTip(tip)
         self.e_pluginLoc.setToolTip(tip)
 
