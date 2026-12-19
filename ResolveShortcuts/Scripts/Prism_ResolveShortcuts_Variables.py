@@ -52,7 +52,7 @@ import os
 
 class Prism_ResolveShortcuts_Variables(object):
     def __init__(self, core, plugin):
-        self.version = "v2.4"
+        self.version = "v2.5"
         self.pluginName = "ResolveShortcuts"
         self.pluginType = "Custom"
         self.sceneFormats = [".resolveShortcut"]
