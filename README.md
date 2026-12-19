@@ -19,7 +19,7 @@ A shortcut can be saved into Prism by opening the Prism Project Browser from the
 
 ## **Notes**
 
-- Tested working up to Resolve 20 and Prism 2.1.0 (Python 3.13).
+- Tested working up to Resolve 21 and Prism 2.1.5.
 - Resolve Studio (paid version) must be used for this plugin to function. This is due to scripting being a Studio version feature. 
 - Two things need to be enabled for the plugin to function: the "Enabled" checkbox and the environment variable set.
 - This does not handle versioning as would be normal for scenefiles.  The shortcut just points to the project (and timeline) in Resolve.  A user can use a workflow where different timeline versions are saved as different shortcuts which will mimic "normal" versioning.
@@ -39,11 +39,11 @@ This plugin is for Windows only, as Prism2 only supports Windows at this time.
 
 You can either download the latest stable release version from: [Latest Release](https://github.com/AltaArts/ResolveShortcuts--Prism-Plugin/releases/latest)
 
-or download the current code zipfile from the green "Code" button above or on [[Github](https://github.com/AltaArts/Gimp_Integration--Prism-Plugin)]
+or download the current code zipfile from the green "Code" button above or on [[Github](https://github.com/AltaArts/ResolveShortcuts--Prism-Plugin)]
 
 Copy the directory named "ResolveShortcuts" to a directory of your choice, or a Prism2 plugin directory.
 
-Prism's default plugin directories are: *{installation path}\Plugins\Apps* and *{installation Path}\Plugins\Custom*.
+Prism's default plugin directories are: *{installation path}\Plugins\Apps* and *{ProgramData}\Prism Pipeline\Plugins\CustomPlugins*.
 
 You can add the additional plugin search paths in Prism2 settings.  Go to Settings->Plugins and click the gear icon.  This opens a dialogue and you may add additional search paths at the bottom.
 
@@ -106,7 +106,7 @@ Various filepaths must be set correctly for shortcuts to function.  The paths wi
 
 #### *Shortcut Icon*:
 
-By default in Prism, the .vbs file type does not have an associated icon.  The plugin adds the association to a custom Resolve icon to differentiate the shortcut.  This should work in most cases, but if desired the shortcut icon can be disabled in the settings.
+By default in Prism, the .resolveShortcut (Python) file type does not have an associated icon.  The plugin adds the association to a custom Resolve icon to differentiate the shortcut.  This should work in most cases, but if desired the shortcut icon can be disabled in the settings.
 
 ![Icon Box](https://github.com/user-attachments/assets/0566cea6-bdc2-4ce4-ab21-b06eb1a28459)
 
